@@ -1,7 +1,7 @@
-puzzle_date,axis,position,clue
-2026-12-01,row,1,Supports Windows
-2026-12-01,row,2,Supports macOS
-2026-12-01,row,3,Supports Linux
-2026-12-01,col,1,Free
-2026-12-01,col,2,$0 to $10
-2026-12-01,col,3,$10 or more
+puzzle_date,axis,position,clue,rule_type,rule_value
+2026-12-01,row,1,Supports Windows,platform,windows
+2026-12-01,row,2,Released before 2015,release_year_lt,2015
+2026-12-01,row,3,Supports Linux,platform,linux
+2026-12-01,col,1,Free,price_eq,0
+2026-12-01,col,2,$0 to $10,price_gt_zero_lt,10
+2026-12-01,col,3,$10 or more,price_gte,10
