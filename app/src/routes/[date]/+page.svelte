@@ -55,6 +55,8 @@
         SteamGrid {data.date}
     </h1>
 
+    <a class="absolute text-white left-1/2 top-8 text-lg" href="/previous">Previous Grids</a>
+
     <div
         class="grid h-[85dvh] aspect-2/3
            grid-cols-[0.75fr_repeat(3,1fr)]
