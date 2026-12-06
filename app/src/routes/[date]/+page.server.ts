@@ -20,6 +20,10 @@ export const load: PageServerLoad = async ({ params }) => {
 	    .from(puzzleConditions)
 	    .where(eq(puzzleConditions.puzzle_date, params.date))
         ;
+    
+    if(puzzle.length == 0) {
+        error(400, "Puzzle does not exist")
+    }
 
 	return {
 		puzzle: puzzle,
