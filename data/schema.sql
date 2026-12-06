@@ -1,10 +1,19 @@
+DROP TABLE IF EXISTS group11.puzzle_answers;
+DROP TABLE IF EXISTS group11.puzzle_conditions;
+DROP TABLE IF EXISTS group11.games;
+
 CREATE TABLE group11.games (
     app_id bigint PRIMARY KEY,
     name text NOT NULL,
     price numeric NOT NULL CHECK (price >= 0),
     windows boolean NOT NULL,
     mac boolean NOT NULL,
-    linux boolean NOT NULL
+    linux boolean NOT NULL,
+    dlc_count numeric NOT NULL,
+    developers text[] NOT NULL,
+    publishers text[] NOT NULL,
+    genres text[] NOT NULL,
+    release_date date NOT NULL
 );
 
 CREATE TABLE group11.puzzle_conditions (
