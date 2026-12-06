@@ -1,9 +1,13 @@
-import { db } from "#lib/server/db/index.ts";
-import { test } from "#lib/server/db/schema.ts";
+import { redirect } from "@sveltejs/kit";
 import type { PageServerLoad } from './$types';
 
-export const load: PageServerLoad = async ({ params }) => {
-	return {
-		post: await db.select().from(test)
-	};
+export const load: PageServerLoad = async () => {
+	// 'en-CA' formats the date strictly as YYYY-MM-DD
+	const todayMST = new Date().toLocaleDateString('en-CA', {
+		timeZone: 'America/Denver'
+	});
+
+	console.log(todayMST)
+
+	redirect(307, `/${todayMST}`);
 };
