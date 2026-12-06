@@ -1,7 +1,25 @@
-puzzle_date,axis,position,clue,rule_type,rule_value
-2026-12-01,row,1,Supports Windows,platform,windows
-2026-12-01,row,2,Released before 2015,release_year_lt,2015
-2026-12-01,row,3,Supports Linux,platform,linux
-2026-12-01,col,1,Free,price_eq,0
-2026-12-01,col,2,$0 to $10,price_gt_zero_lt,10
-2026-12-01,col,3,$10 or more,price_gte,10
+puzzle_date,axis,position,clue
+2026-12-04,row,1,Supports Windows
+2026-12-04,row,2,Supports macOS
+2026-12-04,row,3,Supports Linux
+2026-12-04,col,1,Free
+2026-12-04,col,2,$0 to $10
+2026-12-04,col,3,$10 or more
+2026-12-05,row,1,Strategy Game
+2026-12-05,row,2,Adventure Game
+2026-12-05,row,3,Free to Play
+2026-12-05,col,1,Released before 2020
+2026-12-05,col,2,RPG Game
+2026-12-05,col,3,Developed by Valve
+2026-12-06,row,1,Developed by FromSoftware
+2026-12-06,row,2,Published by Ubisoft
+2026-12-06,row,3,Published by Bethesda
+2026-12-06,col,1,Action Game
+2026-12-06,col,2,RPG Game
+2026-12-06,col,3,Released After 2015
+2026-12-07,row,1,Supports Windows
+2026-12-07,row,2,Released before 2015
+2026-12-07,row,3,Supports Linux
+2026-12-07,col,1,Free
+2026-12-07,col,2,Over $0 and under $10
+2026-12-07,col,3,$10 or more

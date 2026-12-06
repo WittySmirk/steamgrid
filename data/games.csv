@@ -1,210 +1,210 @@
-app_id,name,price,windows,mac,linux,release_date,release_year
-1517290,Battlefield™ 2042,59.99,True,False,False,"Nov 19, 2021",2021
-227300,Euro Truck Simulator 2,4.99,True,True,True,"Oct 12, 2012",2012
-2246340,Monster Hunter Wilds,38.49,True,False,False,"Feb 27, 2025",2025
-270880,American Truck Simulator,4.99,True,True,True,"Feb 2, 2016",2016
-218620,PAYDAY 2,0.99,True,False,True,"Aug 13, 2013",2013
-2694490,Path of Exile 2,29.99,True,False,False,"Dec 6, 2024",2024
-1097150,Fall Guys,0.0,True,False,False,"Aug 3, 2020",2020
-570,Dota 2,0.0,True,True,True,"Jul 9, 2013",2013
-244850,Space Engineers,9.99,True,False,False,"Feb 28, 2019",2019
-526870,Satisfactory,27.99,True,False,False,"Sep 10, 2024",2024
-252490,Rust,19.99,True,True,False,"Feb 8, 2018",2018
-552990,World of Warships,0.0,True,False,False,"Nov 15, 2017",2017
-976730,Halo: The Master Chief Collection,9.99,True,False,False,"Dec 3, 2019",2019
-294100,RimWorld,27.99,True,True,True,"Oct 17, 2018",2018
-578080,PUBG: BATTLEGROUNDS,0.0,True,False,False,"Dec 21, 2017",2017
-518790,theHunter: Call of the Wild™,1.99,True,False,False,"Feb 16, 2017",2017
-488821,Tom Clancy's Rainbow Six® Siege X,0.0,True,False,False,"Dec 1, 2015",2015
-1222680,Need for Speed™ Heat,3.49,True,False,False,"Jun 4, 2020",2020
-289070,Sid Meier’s Civilization® VI,5.99,True,True,True,"Oct 20, 2016",2016
-488822,Tom Clancy's Rainbow Six® Siege X,0.0,True,False,False,"Dec 1, 2015",2015
-8930,Sid Meier's Civilization® V,9.89,True,True,True,"Sep 21, 2010",2010
-105600,Terraria,4.99,True,True,True,"May 16, 2011",2011
-286690,Metro 2033 Redux,1.99,True,True,True,"Aug 25, 2014",2014
-211820,Starbound,4.49,True,True,True,"Jul 22, 2016",2016
-236850,Europa Universalis IV,4.99,True,True,True,"Aug 13, 2013",2013
-1238840,Battlefield™ 1,39.99,True,False,False,"Jun 11, 2020",2020
-346110,ARK: Survival Evolved,9.89,True,True,False,"Aug 27, 2017",2017
-2527500,MiSide,11.99,True,False,False,"Dec 10, 2024",2024
-1289310,Helltaker,0.0,True,True,True,"May 11, 2020",2020
-2379780,Balatro,12.74,True,True,False,"Feb 20, 2024",2024
-1623730,Palworld,22.49,True,False,False,"Jan 18, 2024",2024
-8870,BioShock Infinite,7.49,True,True,True,"Mar 25, 2013",2013
-252950,Rocket League®,0.0,True,False,False,"Jul 6, 2015",2015
-1237970,Titanfall® 2,4.49,True,False,False,"Jun 18, 2020",2020
-435150,Divinity: Original Sin 2 - Definitive Edition,11.24,True,True,False,"Sep 14, 2017",2017
-1599340,Lost Ark,0.0,True,False,False,"Feb 11, 2022",2022
-677620,Splitgate,0.0,True,False,True,"May 24, 2019",2019
-251570,7 Days to Die,24.74,True,True,True,"Jul 25, 2024",2024
-444090,Paladins®,0.0,True,False,False,"May 8, 2018",2018
-108600,Project Zomboid,13.39,True,True,True,"Nov 8, 2013",2013
-581320,Insurgency: Sandstorm,8.99,True,False,False,"Dec 12, 2018",2018
-648800,Raft,13.39,True,False,False,"Jun 20, 2022",2022
-698780,Doki Doki Literature Club!,0.0,True,True,False,"Oct 6, 2017",2017
-281990,Stellaris,9.99,True,True,True,"May 9, 2016",2016
-379720,DOOM,3.99,True,False,False,"May 12, 2016",2016
-222880,Insurgency,3.74,True,True,True,"Jan 22, 2014",2014
-322330,Don't Starve Together,5.09,True,True,True,"Apr 21, 2016",2016
-1938090,Call of Duty®,0.0,True,False,False,"Oct 27, 2022",2022
-412020,Metro Exodus,4.49,True,True,True,"Feb 14, 2020",2020
-1085660,Destiny 2,0.0,True,False,False,"Oct 1, 2019",2019
-2050650,Resident Evil 4,15.99,True,False,False,"Mar 23, 2023",2023
-1240440,Halo Infinite,0.0,True,False,False,"Nov 15, 2021",2021
-438100,VRChat,0.0,True,False,False,"Feb 1, 2017",2017
-424840,Little Nightmares,19.99,True,False,False,"Apr 27, 2017",2017
-1151640,Horizon Zero Dawn™ Complete Edition,0.0,True,False,False,"Aug 7, 2020",2020
-1817070,Marvel’s Spider-Man Remastered,23.99,True,False,False,"Aug 12, 2022",2022
-489830,The Elder Scrolls V: Skyrim Special Edition,9.99,True,False,False,"Oct 27, 2016",2016
-48700,Mount & Blade: Warband,4.99,True,True,True,"Mar 31, 2010",2010
-1332010,Stray,17.99,True,True,False,"Jul 19, 2022",2022
-552500,Warhammer: Vermintide 2,2.99,True,False,False,"Mar 8, 2018",2018
-508440,Totally Accurate Battle Simulator,6.79,True,True,False,"Apr 1, 2021",2021
-4000,Garry's Mod,4.99,True,True,True,"Nov 29, 2006",2006
-362890,Black Mesa,4.99,True,False,True,"Mar 6, 2020",2020
-275850,No Man's Sky,23.99,True,True,False,"Aug 12, 2016",2016
-238960,Path of Exile,0.0,True,True,False,"Oct 23, 2013",2013
-255710,Cities: Skylines,8.99,True,True,True,"Mar 10, 2015",2015
-659,Portal 2,1.99,True,False,True,"Apr 18, 2011",2011
-377160,Fallout 4,7.99,True,False,False,"Nov 9, 2015",2015
-488823,Tom Clancy's Rainbow Six® Siege X,0.0,True,False,False,"Dec 1, 2015",2015
-12210,Grand Theft Auto IV: The Complete Edition,5.99,True,False,False,"Mar 24, 2020",2020
-433340,Slime Rancher,4.99,True,True,True,"Aug 1, 2017",2017
-1196590,Resident Evil Village,9.99,True,False,False,"May 6, 2021",2021
-49520,Borderlands 2,4.99,True,True,True,"Sep 17, 2012",2012
-292030,The Witcher 3: Wild Hunt,3.99,True,False,False,"May 18, 2015",2015
-1551360,Forza Horizon 5,29.99,True,False,False,"Nov 8, 2021",2021
-359550,Tom Clancy's Rainbow Six® Siege X,0.0,True,False,False,"Dec 1, 2015",2015
-2358720,Black Myth: Wukong,59.99,True,False,False,"Aug 19, 2024",2024
-730,Counter-Strike 2,0.0,True,False,True,"Aug 21, 2012",2012
-739630,Phasmophobia,13.99,True,False,False,"Sep 18, 2020",2020
-960090,Bloons TD 6,4.19,True,True,False,"Dec 17, 2018",2018
-22380,Fallout: New Vegas,4.99,True,False,False,"Oct 19, 2010",2010
-381210,Dead by Daylight,7.99,True,False,False,"Jun 14, 2016",2016
-552520,Far Cry® 5,8.99,True,False,False,"Mar 26, 2018",2018
-220,Half-Life 2,1.99,True,False,True,"Nov 16, 2004",2004
-1903340,Clair Obscur: Expedition 33,39.99,True,False,False,"Apr 24, 2025",2025
-504230,Celeste,4.99,True,True,True,"Jan 25, 2018",2018
-582010,Monster Hunter: World,9.89,True,False,False,"Aug 8, 2018",2018
-1604030,V Rising,15.74,True,False,False,"May 8, 2024",2024
-1426210,It Takes Two,7.99,True,False,False,"Mar 25, 2021",2021
-632360,Risk of Rain 2,8.24,True,False,False,"Aug 11, 2020",2020
-203160,Tomb Raider Game of the Year,2.0,True,True,False,"Mar 4, 2013",2013
-883710,Resident Evil 2,9.99,True,False,False,"Jan 24, 2019",2019
-221100,DayZ,22.49,True,False,False,"Dec 13, 2018",2018
-1172470,Apex Legends™,0.0,True,False,False,"Nov 4, 2020",2020
-232090,Killing Floor 2,2.99,True,False,False,"Nov 18, 2016",2016
-244210,Assetto Corsa,4.99,True,False,False,"Dec 19, 2014",2014
-304390,FOR HONOR™,1.49,True,False,False,"Feb 13, 2017",2017
-1468810,鬼谷八荒 Tale of Immortal,13.99,True,False,False,"May 26, 2023",2023
-440,Team Fortress 2,0.0,True,False,True,"Oct 10, 2007",2007
-812140,Assassin's Creed® Odyssey,8.99,True,False,False,"Oct 5, 2018",2018
-444200,World of Tanks Blitz,0.0,True,True,False,"Nov 9, 2016",2016
-814380,Sekiro™: Shadows Die Twice - GOTY Edition,29.99,True,False,False,"Mar 21, 2019",2019
-1203220,NARAKA: BLADEPOINT,0.0,True,False,False,"Aug 11, 2021",2021
-271590,Grand Theft Auto V Legacy,0.0,True,False,False,"Apr 13, 2015",2015
-1086940,Baldur's Gate 3,44.99,True,True,False,"Aug 3, 2023",2023
-10,Counter-Strike,1.99,True,True,True,"Nov 1, 2000",2000
-601150,Devil May Cry 5,7.49,True,False,False,"Mar 7, 2019",2019
-323190,Frostpunk,2.99,True,True,False,"Apr 24, 2018",2018
-477160,Human Fall Flat,5.99,True,True,False,"Jul 22, 2016",2016
-1172380,STAR WARS Jedi: Fallen Order™,3.99,True,False,False,"Nov 14, 2019",2019
-534380,Dying Light 2 Stay Human: Reloaded Edition,17.99,True,False,False,"Feb 3, 2022",2022
-774171,Muse Dash,0.89,True,True,False,"Jun 19, 2019",2019
-671860,BattleBit Remastered,14.99,True,False,False,"Jun 15, 2023",2023
-594650,Hunt: Showdown 1896,13.49,True,False,False,"Aug 27, 2019",2019
-553850,HELLDIVERS™ 2,31.99,True,False,False,"Feb 8, 2024",2024
-3590,Plants vs. Zombies GOTY Edition,4.99,True,True,False,"May 5, 2009",2009
-674940,Stick Fight: The Game,1.99,True,True,False,"Sep 28, 2017",2017
-70,Half-Life,1.99,True,True,True,"Nov 19, 1998",1998
-686810,Hell Let Loose,12.49,True,False,False,"Jul 27, 2021",2021
-1782210,Crab Game,0.0,True,True,True,"Oct 29, 2021",2021
-1091500,Cyberpunk 2077,20.99,True,True,False,"Dec 9, 2020",2020
-1145360,Hades,7.49,True,True,False,"Sep 17, 2020",2020
-391540,Undertale,2.49,True,True,True,"Sep 15, 2015",2015
-311210,Call of Duty®: Black Ops III,19.79,True,True,False,"Nov 5, 2015",2015
-1172620,Sea of Thieves: 2025 Edition,13.99,True,False,False,"Jun 3, 2020",2020
-261550,Mount & Blade II: Bannerlord,24.99,True,False,False,"Oct 25, 2022",2022
-457140,Oxygen Not Included,7.49,True,True,True,"Jul 30, 2019",2019
-306130,The Elder Scrolls® Online,4.99,True,True,False,"May 22, 2017",2017
-367520,Hollow Knight,7.49,True,True,True,"Feb 24, 2017",2017
-488824,Tom Clancy's Rainbow Six® Siege X,0.0,True,False,False,"Dec 1, 2015",2015
-220240,Far Cry 3,3.99,True,False,False,"Dec 4, 2012",2012
-220200,Kerbal Space Program,9.99,True,True,True,"Apr 27, 2015",2015
-1057090,Ori and the Will of the Wisps,7.49,True,False,False,"Mar 10, 2020",2020
-3241660,R.E.P.O.,6.99,True,False,False,"Feb 26, 2025",2025
-782330,DOOM Eternal,9.99,True,False,False,"Mar 19, 2020",2020
-239140,Dying Light,3.74,True,True,True,"Jan 26, 2015",2015
-646570,Slay the Spire,2.49,True,True,True,"Jan 23, 2019",2019
-570940,DARK SOULS™: REMASTERED,39.99,True,False,False,"May 23, 2018",2018
-319630,Life is Strange - Episode 1,0.0,True,True,True,"Jan 29, 2015",2015
-524220,NieR:Automata™,15.99,True,False,False,"Mar 17, 2017",2017
-813780,Age of Empires II: Definitive Edition,12.24,True,False,False,"Nov 14, 2019",2019
-1118200,People Playground,0.99,True,False,False,"Jul 23, 2019",2019
-304930,Unturned,0.0,True,True,True,"Jul 7, 2017",2017
-230410,Warframe,0.0,True,False,False,"Mar 25, 2013",2013
-107410,Arma 3,7.49,True,True,False,"Sep 12, 2013",2013
-431960,Wallpaper Engine,3.99,True,False,False,"Nov 16, 2018",2018
-1868140,DAVE THE DIVER,10.99,True,True,False,"Jun 28, 2023",2023
-208650,Batman™: Arkham Knight,3.99,True,False,False,"Jun 23, 2015",2015
-1794680,Vampire Survivors,3.74,True,True,False,"Oct 20, 2022",2022
-1222670,The Sims™ 4,0.0,True,False,False,"Jun 18, 2020",2020
-204360,Castle Crashers®,1.49,True,True,False,"Sep 26, 2012",2012
-219740,Don't Starve,2.49,True,True,True,"Apr 23, 2013",2013
-219150,Hotline Miami,1.99,True,True,True,"Oct 23, 2012",2012
-1167630,Teardown,14.99,True,False,False,"Apr 21, 2022",2022
-2881650,Content Warning,5.59,True,False,False,"Apr 1, 2024",2024
-393380,Squad,19.99,True,False,False,"Sep 23, 2020",2020
-594570,Total War: WARHAMMER II,14.99,True,True,True,"Sep 28, 2017",2017
-990080,Hogwarts Legacy,5.99,True,False,False,"Feb 10, 2023",2023
-1222140,Detroit: Become Human,3.99,True,False,False,"Jun 18, 2020",2020
-238320,Outlast,3.74,True,True,True,"Sep 4, 2013",2013
-236390,War Thunder,0.0,True,True,True,"Aug 15, 2013",2013
-387990,Scrap Mechanic,13.39,True,False,False,"Jan 19, 2016",2016
-1144200,Ready or Not,29.99,True,False,False,"Dec 13, 2023",2023
-413150,Stardew Valley,8.99,True,True,True,"Feb 26, 2016",2016
-268910,Cuphead,13.99,True,True,False,"Sep 29, 2017",2017
-322170,Geometry Dash,2.49,True,True,False,"Dec 22, 2014",2014
-588650,Dead Cells,12.49,True,True,True,"Aug 6, 2018",2018
-1174180,Red Dead Redemption 2,14.99,True,False,False,"Dec 5, 2019",2019
-427520,Factorio,35.0,True,True,True,"Aug 14, 2020",2020
-240,Counter-Strike: Source,1.99,True,False,True,"Nov 1, 2004",2004
-397540,Borderlands 3,5.99,True,False,False,"Mar 13, 2020",2020
-3164500,Schedule I,13.99,True,False,False,"Mar 24, 2025",2025
-548430,Deep Rock Galactic,8.99,True,False,False,"May 13, 2020",2020
-1229490,ULTRAKILL,17.49,True,False,False,"Sep 3, 2020",2020
-361420,ASTRONEER,8.99,True,False,False,"Feb 5, 2019",2019
-1238810,Battlefield™ V,49.99,True,False,False,"Oct 22, 2020",2020
-379430,Kingdom Come: Deliverance,5.99,True,False,False,"Feb 13, 2018",2018
-72850,The Elder Scrolls V: Skyrim,19.99,True,False,False,"Nov 10, 2011",2011
-1326470,Sons Of The Forest,9.29,True,False,False,"Feb 22, 2024",2024
-400,Portal,1.99,True,False,True,"Oct 10, 2007",2007
-1063730,New World: Aeternum,59.99,True,False,False,"Sep 28, 2021",2021
-50100,Sid Meier's Civilization® V,9.89,True,True,True,"Sep 21, 2010",2010
-291550,Brawlhalla,0.0,True,True,False,"Oct 17, 2017",2017
-945360,Among Us,2.99,True,False,False,"Nov 16, 2018",2018
-2767030,Marvel Rivals,0.0,True,False,False,"Dec 5, 2024",2024
-1593500,God of War,19.99,True,False,False,"Jan 14, 2022",2022
-1092790,Inscryption,7.99,True,True,True,"Oct 19, 2021",2021
-264710,Subnautica,7.49,True,True,False,"Jan 23, 2018",2018
-305620,The Long Dark,9.99,True,True,True,"Aug 1, 2017",2017
-550,Left 4 Dead 2,1.99,True,False,True,"Nov 16, 2009",2009
-374320,DARK SOULS™ III,59.99,True,False,False,"Apr 11, 2016",2016
-394360,Hearts of Iron IV,14.99,True,True,True,"Jun 6, 2016",2016
-2183900,"Warhammer 40,000: Space Marine 2",23.99,True,False,False,"Sep 9, 2024",2024
-225540,Just Cause™ 3,2.99,True,False,False,"Nov 30, 2015",2015
-620,Portal 2,1.99,True,False,True,"Apr 18, 2011",2011
-223470,POSTAL 2,0.99,True,False,True,"Nov 2, 2012",2012
-433850,Z1 Battle Royale,0.0,True,False,False,"Feb 28, 2018",2018
-242760,The Forest,4.59,True,False,False,"Apr 30, 2018",2018
-1245620,ELDEN RING,38.99,True,False,False,"Feb 24, 2022",2022
-284160,BeamNG.drive,19.99,True,False,False,"May 29, 2015",2015
-250900,The Binding of Isaac: Rebirth,7.49,True,True,True,"Nov 4, 2014",2014
-1158310,Crusader Kings III,14.99,True,True,True,"Sep 1, 2020",2020
-262060,Darkest Dungeon®,3.74,True,True,True,"Jan 19, 2016",2016
-1966720,Lethal Company,7.49,True,False,False,"Oct 23, 2023",2023
-892970,Valheim,9.99,True,True,True,"Feb 2, 2021",2021
-632470,Disco Elysium - The Final Cut,3.99,True,True,False,"Oct 15, 2019",2019
-391220,Rise of the Tomb Raider™,2.99,True,True,True,"Feb 9, 2016",2016
-700330,SCP: Secret Laboratory,0.0,True,False,False,"Dec 29, 2017",2017
-1677740,Stumble Guys,0.0,True,False,False,"Oct 7, 2021",2021
+app_id,name,price,windows,mac,linux,dlc_count,developers,publishers,genres,release_date
+1517290,Battlefield™ 2042,59.99,True,False,False,2,"{""DICE""}","{""Electronic Arts""}","{""Action"",""Adventure"",""Casual""}",2021-11-19
+227300,Euro Truck Simulator 2,4.99,True,True,True,105,"{""SCS Software""}","{""SCS Software""}","{""Indie"",""Simulation""}",2012-10-12
+2246340,Monster Hunter Wilds,38.49,True,False,False,190,"{""CAPCOM Co., Ltd.""}","{""CAPCOM Co., Ltd.""}","{""Action"",""Adventure"",""RPG""}",2025-02-27
+270880,American Truck Simulator,4.99,True,True,True,58,"{""SCS Software""}","{""SCS Software""}","{""Indie"",""Simulation""}",2016-02-02
+218620,PAYDAY 2,0.99,True,False,True,79,"{""OVERKILL - a Starbreeze Studio.""}","{""Starbreeze Entertainment""}","{""Action"",""RPG""}",2013-08-13
+2694490,Path of Exile 2,29.99,True,False,False,9,"{""Grinding Gear Games""}","{""Grinding Gear Games""}","{""Action"",""Adventure"",""Massively Multiplayer"",""RPG"",""Early Access""}",2024-12-06
+1097150,Fall Guys,0.0,True,False,False,0,"{""Mediatonic""}",{},"{""Action"",""Casual"",""Indie"",""Massively Multiplayer"",""Sports""}",2020-08-03
+570,Dota 2,0.0,True,True,True,2,"{""Valve""}","{""Valve""}","{""Action"",""Strategy"",""Free To Play""}",2013-07-09
+244850,Space Engineers,9.99,True,False,False,18,"{""Keen Software House""}","{""Keen Software House""}","{""Action"",""Indie"",""Simulation"",""Strategy""}",2019-02-28
+526870,Satisfactory,27.99,True,False,False,1,"{""Coffee Stain Studios""}","{""Coffee Stain Publishing""}","{""Adventure"",""Indie"",""Simulation"",""Strategy""}",2024-09-10
+252490,Rust,19.99,True,True,False,5,"{""Facepunch Studios""}","{""Facepunch Studios""}","{""Action"",""Adventure"",""Indie"",""Massively Multiplayer"",""RPG""}",2018-02-08
+552990,World of Warships,0.0,True,False,False,25,"{""Wargaming Group Limited""}","{""Wargaming Group Limited""}","{""Action"",""Massively Multiplayer"",""Simulation"",""Strategy"",""Free To Play""}",2017-11-15
+976730,Halo: The Master Chief Collection,9.99,True,False,False,6,"{""343 Industries"",""Splash Damage"",""Ruffian Games"",""Bungie"",""Saber Interactive""}","{""Xbox Game Studios""}","{""Action""}",2019-12-03
+294100,RimWorld,27.99,True,True,True,10,"{""Ludeon Studios""}","{""Ludeon Studios""}","{""Indie"",""Simulation"",""Strategy""}",2018-10-17
+578080,PUBG: BATTLEGROUNDS,0.0,True,False,False,0,"{""PUBG Corporation""}","{""KRAFTON, Inc.""}","{""Action"",""Adventure"",""Massively Multiplayer"",""Free To Play""}",2017-12-21
+518790,theHunter: Call of the Wild™,1.99,True,False,False,57,"{""Expansive Worlds""}","{""Avalanche Studios""}","{""Adventure"",""Simulation"",""Sports""}",2017-02-16
+488821,Tom Clancy's Rainbow Six® Siege X,0.0,True,False,False,9,"{""Ubisoft Montreal""}","{""Ubisoft""}","{""Action"",""Free To Play""}",2015-12-01
+1222680,Need for Speed™ Heat,3.49,True,False,False,2,"{""Ghost Games""}","{""Electronic Arts""}","{""Action"",""Adventure"",""Racing"",""Sports""}",2020-06-04
+289070,Sid Meier’s Civilization® VI,5.99,True,True,True,10,"{""Firaxis Games"",""Aspyr (Mac)"",""Aspyr (Linux)""}","{""2K"",""Aspyr (Mac)"",""Aspyr (Linux)""}","{""Strategy""}",2016-10-20
+488822,Tom Clancy's Rainbow Six® Siege X,0.0,True,False,False,9,"{""Ubisoft Montreal""}","{""Ubisoft""}","{""Action"",""Free To Play""}",2015-12-01
+8930,Sid Meier's Civilization® V,9.89,True,True,True,15,"{""Firaxis Games"",""Aspyr (Mac)"",""Aspyr (Linux)""}","{""2K"",""Aspyr (Mac)"",""Aspyr (Linux)""}","{""Strategy""}",2010-09-21
+105600,Terraria,4.99,True,True,True,2,"{""Re-Logic""}","{""Re-Logic""}","{""Action"",""Adventure"",""Indie"",""RPG""}",2011-05-16
+286690,Metro 2033 Redux,1.99,True,True,True,0,"{""4A Games""}","{""Deep Silver""}","{""Action""}",2014-08-25
+211820,Starbound,4.49,True,True,True,1,"{""Chucklefish""}","{""Chucklefish""}","{""Action"",""Adventure"",""Casual"",""Indie"",""RPG""}",2016-07-22
+236850,Europa Universalis IV,4.99,True,True,True,33,"{""Paradox Development Studio"",""Paradox Tinto""}","{""Paradox Interactive""}","{""Simulation"",""Strategy""}",2013-08-13
+1238840,Battlefield™ 1,39.99,True,False,False,7,"{""DICE""}","{""Electronic Arts""}","{""Action"",""Massively Multiplayer""}",2020-06-11
+346110,ARK: Survival Evolved,9.89,True,True,False,18,"{""Studio Wildcard"",""Instinct Games"",""Efecto Studios"",""Virtual Basement LLC""}","{""Studio Wildcard"",""Snail Games USA""}","{""Action"",""Adventure"",""Indie"",""Massively Multiplayer"",""RPG""}",2017-08-27
+2527500,MiSide,11.99,True,False,False,1,"{""AIHASTO""}","{""IndieArk"",""Shochiku (Japan)""}","{""Adventure"",""Indie"",""RPG"",""Simulation""}",2024-12-10
+1289310,Helltaker,0.0,True,True,True,1,"{""vanripper""}","{""vanripper""}","{""Adventure"",""Free To Play"",""Indie""}",2020-05-11
+2379780,Balatro,12.74,True,True,False,1,"{""LocalThunk""}","{""Playstack""}","{""Casual"",""Indie"",""Strategy""}",2024-02-20
+1623730,Palworld,22.49,True,False,False,1,"{""Pocketpair""}","{""Pocketpair""}","{""Action"",""Adventure"",""Indie"",""RPG"",""Early Access""}",2024-01-18
+8870,BioShock Infinite,7.49,True,True,True,5,"{""Irrational Games"",""Virtual Programming (Linux)""}","{""2K""}","{""Action""}",2013-03-25
+252950,Rocket League®,0.0,True,False,False,0,"{""Psyonix LLC""}","{""Psyonix LLC""}","{""Action"",""Indie"",""Racing"",""Sports""}",2015-07-06
+1237970,Titanfall® 2,4.49,True,False,False,5,"{""Respawn Entertainment""}","{""Electronic Arts""}","{""Action""}",2020-06-18
+435150,Divinity: Original Sin 2 - Definitive Edition,11.24,True,True,False,3,"{""Larian Studios""}","{""Larian Studios""}","{""Adventure"",""RPG"",""Strategy""}",2017-09-14
+1599340,Lost Ark,0.0,True,False,False,7,"{""Smilegate RPG""}","{""Amazon Game Studios""}","{""Action"",""Adventure"",""Massively Multiplayer"",""RPG"",""Free To Play""}",2022-02-11
+677620,Splitgate,0.0,True,False,True,0,"{""1047 Games""}","{""1047 Games""}","{""Action"",""Free To Play"",""Indie""}",2019-05-24
+251570,7 Days to Die,24.74,True,True,True,9,"{""The Fun Pimps""}","{""The Fun Pimps Entertainment LLC""}","{""Action"",""Adventure"",""Indie"",""RPG"",""Simulation"",""Strategy""}",2024-07-25
+444090,Paladins®,0.0,True,False,False,8,"{""Evil Mojo Games""}","{""Hi-Rez Studios""}","{""Action"",""Adventure"",""Massively Multiplayer"",""Strategy"",""Free To Play""}",2018-05-08
+108600,Project Zomboid,13.39,True,True,True,0,"{""The Indie Stone""}","{""The Indie Stone""}","{""Indie"",""RPG"",""Simulation"",""Early Access""}",2013-11-08
+581320,Insurgency: Sandstorm,8.99,True,False,False,55,"{""New World Interactive""}","{""Focus Entertainment""}","{""Action""}",2018-12-12
+648800,Raft,13.39,True,False,False,0,"{""Redbeet Interactive""}","{""Axolot Games""}","{""Adventure"",""Indie"",""Simulation""}",2022-06-20
+698780,Doki Doki Literature Club!,0.0,True,True,False,1,"{""Team Salvato""}","{""Team Salvato""}","{""Casual"",""Free To Play"",""Indie""}",2017-10-06
+281990,Stellaris,9.99,True,True,True,32,"{""Paradox Development Studio""}","{""Paradox Interactive""}","{""Simulation"",""Strategy""}",2016-05-09
+379720,DOOM,3.99,True,False,False,1,"{""id Software""}","{""Bethesda Softworks""}","{""Action""}",2016-05-12
+222880,Insurgency,3.74,True,True,True,0,"{""New World Interactive""}","{""New World Interactive""}","{""Action"",""Indie"",""Strategy""}",2014-01-22
+322330,Don't Starve Together,5.09,True,True,True,49,"{""Klei Entertainment""}","{""Klei Entertainment""}","{""Action"",""Adventure"",""Indie"",""RPG"",""Simulation"",""Strategy""}",2016-04-21
+1938090,Call of Duty®,0.0,True,False,False,43,"{""Treyarch"",""Raven Software"",""Beenox"",""High Moon Studios"",""Sledgehammer Games"",""Infinity Ward"",""Activision Shanghai"",""Demonware""}","{""Activision""}","{""Action""}",2022-10-27
+412020,Metro Exodus,4.49,True,True,True,3,"{""4A Games""}","{""Deep Silver""}","{""Action""}",2020-02-14
+1085660,Destiny 2,0.0,True,False,False,16,"{""Bungie""}","{""Bungie""}","{""Action"",""Adventure"",""Free To Play""}",2019-10-01
+2050650,Resident Evil 4,15.99,True,False,False,27,"{""CAPCOM Co., Ltd.""}","{""CAPCOM Co., Ltd.""}","{""Action"",""Adventure""}",2023-03-23
+1240440,Halo Infinite,0.0,True,False,False,1,"{""343 Industries""}","{""Xbox Game Studios""}","{""Action"",""Free To Play""}",2021-11-15
+438100,VRChat,0.0,True,False,False,0,"{""VRChat Inc.""}","{""VRChat Inc.""}","{""Adventure"",""Casual"",""Massively Multiplayer"",""Simulation"",""Sports"",""Free To Play"",""Early Access""}",2017-02-01
+424840,Little Nightmares,19.99,True,False,False,9,"{""Tarsier Studios""}","{""BANDAI NAMCO Entertainment""}","{""Adventure""}",2017-04-27
+1151640,Horizon Zero Dawn™ Complete Edition,0.0,True,False,False,0,"{""Guerrilla""}","{""PlayStation Publishing LLC""}","{""Action"",""Adventure"",""RPG""}",2020-08-07
+1817070,Marvel’s Spider-Man Remastered,23.99,True,False,False,0,"{""Insomniac Games"",""Nixxes Software""}","{""PlayStation Publishing LLC""}","{""Action"",""Adventure"",""Casual""}",2022-08-12
+489830,The Elder Scrolls V: Skyrim Special Edition,9.99,True,False,False,2,"{""Bethesda Game Studios""}","{""Bethesda Softworks""}","{""RPG""}",2016-10-27
+48700,Mount & Blade: Warband,4.99,True,True,True,2,"{""TaleWorlds Entertainment""}","{""TaleWorlds Entertainment""}","{""Action"",""RPG""}",2010-03-31
+1332010,Stray,17.99,True,True,False,1,"{""BlueTwelve Studio""}","{""Annapurna Interactive""}","{""Adventure"",""Indie""}",2022-07-19
+552500,Warhammer: Vermintide 2,2.99,True,False,False,21,"{""Fatshark""}","{""Fatshark""}","{""Action"",""Indie"",""RPG""}",2018-03-08
+508440,Totally Accurate Battle Simulator,6.79,True,True,False,1,"{""Landfall""}","{""Landfall""}","{""Indie"",""Simulation"",""Strategy""}",2021-04-01
+4000,Garry's Mod,4.99,True,True,True,0,"{""Facepunch Studios""}","{""Valve""}","{""Casual"",""Indie"",""Simulation""}",2006-11-29
+362890,Black Mesa,4.99,True,False,True,0,"{""Crowbar Collective""}","{""Crowbar Collective""}","{""Action"",""Adventure"",""Indie""}",2020-03-06
+275850,No Man's Sky,23.99,True,True,False,1,"{""Hello Games""}","{""Hello Games""}","{""Action"",""Adventure""}",2016-08-12
+238960,Path of Exile,0.0,True,True,False,6,"{""Grinding Gear Games""}","{""Grinding Gear Games""}","{""Action"",""Adventure"",""Indie"",""Massively Multiplayer"",""RPG"",""Free To Play""}",2013-10-23
+255710,Cities: Skylines,8.99,True,True,True,72,"{""Colossal Order""}","{""Paradox Interactive""}","{""Simulation"",""Strategy""}",2015-03-10
+659,Portal 2,1.99,True,False,True,1,"{""Valve""}","{""Valve""}","{""Action"",""Adventure""}",2011-04-18
+377160,Fallout 4,7.99,True,False,False,10,"{""Bethesda Game Studios""}","{""Bethesda Softworks""}","{""RPG""}",2015-11-09
+488823,Tom Clancy's Rainbow Six® Siege X,0.0,True,False,False,9,"{""Ubisoft Montreal""}","{""Ubisoft""}","{""Action"",""Free To Play""}",2015-12-01
+12210,Grand Theft Auto IV: The Complete Edition,5.99,True,False,False,0,"{""Rockstar North"",""Rockstar Toronto""}","{""Rockstar Games""}","{""Action"",""Adventure""}",2020-03-24
+433340,Slime Rancher,4.99,True,True,True,5,"{""Monomi Park""}","{""Monomi Park""}","{""Action"",""Adventure"",""Indie"",""Simulation""}",2017-08-01
+1196590,Resident Evil Village,9.99,True,False,False,7,"{""CAPCOM Co., Ltd.""}","{""CAPCOM Co., Ltd.""}","{""Action""}",2021-05-06
+49520,Borderlands 2,4.99,True,True,True,5,"{""Gearbox Software"",""Aspyr (Mac)"",""Aspyr (Linux)""}","{""2K"",""Aspyr (Mac)"",""Aspyr (Linux)""}","{""Action"",""RPG""}",2012-09-17
+292030,The Witcher 3: Wild Hunt,3.99,True,False,False,22,"{""CD PROJEKT RED""}","{""CD PROJEKT RED""}","{""RPG""}",2015-05-18
+1551360,Forza Horizon 5,29.99,True,False,False,52,"{""Playground Games""}","{""Xbox Game Studios""}","{""Action"",""Adventure"",""Racing"",""Simulation"",""Sports""}",2021-11-08
+359550,Tom Clancy's Rainbow Six® Siege X,0.0,True,False,False,9,"{""Ubisoft Montreal""}","{""Ubisoft""}","{""Action"",""Free To Play""}",2015-12-01
+2358720,Black Myth: Wukong,59.99,True,False,False,2,"{""Game Science""}","{""Game Science""}","{""Action"",""Adventure"",""RPG""}",2024-08-19
+730,Counter-Strike 2,0.0,True,False,True,1,"{""Valve""}","{""Valve""}","{""Action"",""Free To Play""}",2012-08-21
+739630,Phasmophobia,13.99,True,False,False,0,"{""Kinetic Games""}","{""Kinetic Games""}","{""Action"",""Indie"",""Early Access""}",2020-09-18
+960090,Bloons TD 6,4.19,True,True,False,3,"{""Ninja Kiwi""}","{""Ninja Kiwi""}","{""Strategy""}",2018-12-17
+22380,Fallout: New Vegas,4.99,True,False,False,7,"{""Obsidian Entertainment""}","{""Bethesda Softworks""}","{""Action"",""RPG""}",2010-10-19
+381210,Dead by Daylight,7.99,True,False,False,37,"{""Behaviour Interactive Inc.""}","{""Behaviour Interactive Inc.""}","{""Action""}",2016-06-14
+552520,Far Cry® 5,8.99,True,False,False,5,"{""Ubisoft Montreal"",""Red Storm"",""Ubisoft Shanghai"",""Ubisoft Toronto"",""Ubisoft Kiev""}","{""Ubisoft""}","{""Action"",""Adventure""}",2018-03-26
+220,Half-Life 2,1.99,True,False,True,1,"{""Valve""}","{""Valve""}","{""Action""}",2004-11-16
+1903340,Clair Obscur: Expedition 33,39.99,True,False,False,4,"{""Sandfall Interactive""}","{""Kepler Interactive""}","{""Action"",""RPG""}",2025-04-24
+504230,Celeste,4.99,True,True,True,1,"{""Maddy Makes Games Inc."",""Extremely OK Games, Ltd.""}","{""Maddy Makes Games Inc.""}","{""Action"",""Adventure"",""Indie""}",2018-01-25
+582010,Monster Hunter: World,9.89,True,False,False,200,"{""CAPCOM Co., Ltd.""}","{""CAPCOM Co., Ltd.""}","{""Action""}",2018-08-08
+1604030,V Rising,15.74,True,False,False,6,"{""Stunlock Studios""}","{""Stunlock Studios""}","{""Action"",""Adventure"",""Massively Multiplayer""}",2024-05-08
+1426210,It Takes Two,7.99,True,False,False,1,"{""Hazelight Studios""}","{""Electronic Arts""}","{""Action"",""Adventure""}",2021-03-25
+632360,Risk of Rain 2,8.24,True,False,False,6,"{""Hopoo Games""}","{""Gearbox Publishing""}","{""Action"",""Indie""}",2020-08-11
+203160,Tomb Raider Game of the Year,2.0,True,True,False,0,"{""Crystal Dynamics"",""Eidos-Montréal"",""Feral Interactive (Mac)"",""Nixxes""}","{""Crystal Dynamics"",""Feral Interactive (Mac)""}","{""Action"",""Adventure""}",2013-03-04
+883710,Resident Evil 2,9.99,True,False,False,13,"{""CAPCOM Co., Ltd.""}","{""CAPCOM Co., Ltd.""}","{""Action""}",2019-01-24
+221100,DayZ,22.49,True,False,False,3,"{""Bohemia Interactive""}","{""Bohemia Interactive""}","{""Action"",""Adventure"",""Massively Multiplayer""}",2018-12-13
+1172470,Apex Legends™,0.0,True,False,False,0,"{""Respawn""}","{""Electronic Arts""}","{""Action"",""Adventure"",""Free To Play""}",2020-11-04
+232090,Killing Floor 2,2.99,True,False,False,5,"{""Tripwire Interactive""}","{""Tripwire Interactive""}","{""Action""}",2016-11-18
+244210,Assetto Corsa,4.99,True,False,False,11,"{""Kunos Simulazioni""}","{""Kunos Simulazioni""}","{""Indie"",""Racing"",""Simulation"",""Sports""}",2014-12-19
+304390,FOR HONOR™,1.49,True,False,False,39,"{""Ubisoft Montreal"",""Ubisoft Quebec"",""Ubisoft Toronto"",""Blue Byte""}","{""Ubisoft""}","{""Action""}",2017-02-13
+1468810,鬼谷八荒 Tale of Immortal,13.99,True,False,False,4,"{""鬼谷工作室""}","{""鬼谷工作室"",""Lightning Games""}","{""Action"",""Adventure"",""Indie"",""RPG"",""Simulation""}",2023-05-26
+440,Team Fortress 2,0.0,True,False,True,1,"{""Valve""}","{""Valve""}","{""Action"",""Free To Play""}",2007-10-10
+812140,Assassin's Creed® Odyssey,8.99,True,False,False,3,"{""Ubisoft Quebec"",""Ubisoft Montreal"",""Ubisoft Bucharest"",""Ubisoft Singapore"",""Ubisoft Montpellier"",""Ubisoft Kiev"",""Ubisoft Shanghai""}","{""Ubisoft""}","{""Action"",""Adventure"",""RPG""}",2018-10-05
+444200,World of Tanks Blitz,0.0,True,True,False,15,"{""Wargaming Group Limited""}","{""Wargaming Group Limited""}","{""Action"",""Massively Multiplayer"",""Simulation"",""Strategy"",""Free To Play""}",2016-11-09
+814380,Sekiro™: Shadows Die Twice - GOTY Edition,29.99,True,False,False,0,"{""FromSoftware, Inc.""}","{""Activision (Excluding Japan and Asia)"",""FromSoftware, Inc. (Japan)"",""方块游戏 (Asia)""}","{""Action"",""Adventure""}",2019-03-21
+1203220,NARAKA: BLADEPOINT,0.0,True,False,False,4,"{""24 Entertainment""}","{""NetEase Games Global""}","{""Action"",""Adventure"",""Massively Multiplayer"",""Free To Play""}",2021-08-11
+271590,Grand Theft Auto V Legacy,0.0,True,False,False,0,"{""Rockstar North""}","{""Rockstar Games""}","{""Action"",""Adventure""}",2015-04-13
+1086940,Baldur's Gate 3,44.99,True,True,False,2,"{""Larian Studios""}","{""Larian Studios""}","{""Adventure"",""RPG"",""Strategy""}",2023-08-03
+10,Counter-Strike,1.99,True,True,True,0,"{""Valve""}","{""Valve""}","{""Action""}",2000-11-01
+601150,Devil May Cry 5,7.49,True,False,False,32,"{""CAPCOM Co., Ltd.""}","{""CAPCOM Co., Ltd.""}","{""Action""}",2019-03-07
+323190,Frostpunk,2.99,True,True,False,7,"{""11 bit studios""}","{""11 bit studios""}","{""Simulation"",""Strategy""}",2018-04-24
+477160,Human Fall Flat,5.99,True,True,False,1,"{""No Brakes Games""}","{""Curve Games""}","{""Adventure"",""Casual"",""Indie"",""Simulation""}",2016-07-22
+1172380,STAR WARS Jedi: Fallen Order™,3.99,True,False,False,0,"{""Respawn Entertainment""}","{""Electronic Arts""}","{""Action"",""Adventure""}",2019-11-14
+534380,Dying Light 2 Stay Human: Reloaded Edition,17.99,True,False,False,15,"{""Techland""}","{""Techland""}","{""Action"",""Adventure"",""RPG""}",2022-02-03
+774171,Muse Dash,0.89,True,True,False,1,"{""peropero""}","{""hasuhasu""}","{""Action"",""Casual"",""Indie""}",2019-06-19
+671860,BattleBit Remastered,14.99,True,False,False,1,"{""SgtOkiDoki"",""Vilaskis"",""TheLiquidHorse""}","{""SgtOkiDoki""}","{""Action"",""Massively Multiplayer"",""Early Access""}",2023-06-15
+594650,Hunt: Showdown 1896,13.49,True,False,False,70,"{""Crytek""}","{""Crytek""}","{""Action""}",2019-08-27
+553850,HELLDIVERS™ 2,31.99,True,False,False,1,"{""Arrowhead Game Studios""}","{""PlayStation Publishing LLC""}","{""Action""}",2024-02-08
+3590,Plants vs. Zombies GOTY Edition,4.99,True,True,False,0,"{""PopCap Games, Inc.""}","{""PopCap Games, Inc."",""Electronic Arts""}","{""Strategy""}",2009-05-05
+674940,Stick Fight: The Game,1.99,True,True,False,1,"{""Landfall West""}","{""Landfall""}","{""Action"",""Casual"",""Indie""}",2017-09-28
+70,Half-Life,1.99,True,True,True,1,"{""Valve""}","{""Valve""}","{""Action""}",1998-11-19
+686810,Hell Let Loose,12.49,True,False,False,33,"{""Expression Games""}","{""Team17""}","{""Action"",""Indie"",""Massively Multiplayer"",""Simulation"",""Strategy""}",2021-07-27
+1782210,Crab Game,0.0,True,True,True,0,"{""Dani""}","{""Dani""}","{""Action"",""Casual"",""Free To Play"",""Indie"",""Racing""}",2021-10-29
+1091500,Cyberpunk 2077,20.99,True,True,False,3,"{""CD PROJEKT RED""}","{""CD PROJEKT RED""}","{""RPG""}",2020-12-09
+1145360,Hades,7.49,True,True,False,1,"{""Supergiant Games""}","{""Supergiant Games""}","{""Action"",""Indie"",""RPG""}",2020-09-17
+391540,Undertale,2.49,True,True,True,1,"{""tobyfox""}","{""tobyfox""}","{""Indie"",""RPG""}",2015-09-15
+311210,Call of Duty®: Black Ops III,19.79,True,True,False,10,"{""Treyarch"",""Aspyr (Mac)""}","{""Activision"",""Aspyr (Mac)""}","{""Action"",""Adventure""}",2015-11-05
+1172620,Sea of Thieves: 2025 Edition,13.99,True,False,False,6,"{""Rare Ltd""}","{""Xbox Game Studios""}","{""Action"",""Adventure""}",2020-06-03
+261550,Mount & Blade II: Bannerlord,24.99,True,False,False,3,"{""TaleWorlds Entertainment""}","{""TaleWorlds Entertainment""}","{""Action"",""Indie"",""RPG"",""Simulation"",""Strategy""}",2022-10-25
+457140,Oxygen Not Included,7.49,True,True,True,6,"{""Klei Entertainment""}","{""Klei Entertainment""}","{""Indie"",""Simulation""}",2019-07-30
+306130,The Elder Scrolls® Online,4.99,True,True,False,6,"{""ZeniMax Online Studios""}","{""Bethesda Softworks""}","{""Action"",""Adventure"",""Massively Multiplayer"",""RPG""}",2017-05-22
+367520,Hollow Knight,7.49,True,True,True,2,"{""Team Cherry""}","{""Team Cherry""}","{""Action"",""Adventure"",""Indie""}",2017-02-24
+488824,Tom Clancy's Rainbow Six® Siege X,0.0,True,False,False,9,"{""Ubisoft Montreal""}","{""Ubisoft""}","{""Action"",""Free To Play""}",2015-12-01
+220240,Far Cry 3,3.99,True,False,False,0,"{""Ubisoft Montreal, Massive Entertainment, and Ubisoft Shanghai""}","{""Ubisoft""}","{""Action"",""Adventure""}",2012-12-04
+220200,Kerbal Space Program,9.99,True,True,True,2,"{""Squad""}","{""Private Division""}","{""Indie"",""Simulation""}",2015-04-27
+1057090,Ori and the Will of the Wisps,7.49,True,False,False,1,"{""Moon Studios GmbH""}","{""Xbox Game Studios""}","{""Action""}",2020-03-10
+3241660,R.E.P.O.,6.99,True,False,False,0,"{""semiwork""}","{""semiwork""}","{""Action"",""Early Access""}",2025-02-26
+782330,DOOM Eternal,9.99,True,False,False,13,"{""id Software""}","{""Bethesda Softworks""}","{""Action""}",2020-03-19
+239140,Dying Light,3.74,True,True,True,41,"{""Techland""}","{""Techland""}","{""Action"",""RPG""}",2015-01-26
+646570,Slay the Spire,2.49,True,True,True,1,"{""Mega Crit""}","{""Mega Crit""}","{""Indie"",""Strategy""}",2019-01-23
+570940,DARK SOULS™: REMASTERED,39.99,True,False,False,0,"{""QLOC"",""FromSoftware, Inc.""}","{""FromSoftware, Inc."",""Bandai Namco Entertainment""}","{""Action""}",2018-05-23
+319630,Life is Strange - Episode 1,0.0,True,True,True,1,"{""DONTNOD Entertainment"",""Feral Interactive (Mac)"",""Feral Interactive (Linux)""}","{""Square Enix"",""Feral interactive (Mac)"",""Feral Interactive (Linux)""}","{""Action"",""Adventure""}",2015-01-29
+524220,NieR:Automata™,15.99,True,False,False,7,"{""Square Enix"",""PlatinumGames Inc.""}","{""Square Enix""}","{""Action"",""RPG""}",2017-03-17
+813780,Age of Empires II: Definitive Edition,12.24,True,False,False,14,"{""World's Edge"",""Forgotten Empires"",""CaptureAge"",""Tantalus Media"",""Wicked Witch""}","{""Xbox Game Studios""}","{""Strategy""}",2019-11-14
+1118200,People Playground,0.99,True,False,False,0,"{""mestiez""}","{""Studio Minus""}","{""Action"",""Casual"",""Indie"",""Simulation""}",2019-07-23
+304930,Unturned,0.0,True,True,True,1,"{""Smartly Dressed Games""}","{""Smartly Dressed Games""}","{""Action"",""Adventure"",""Casual"",""Indie"",""Free To Play""}",2017-07-07
+230410,Warframe,0.0,True,False,False,15,"{""Digital Extremes""}","{""Digital Extremes""}","{""Action"",""RPG"",""Free To Play""}",2013-03-25
+107410,Arma 3,7.49,True,True,False,21,"{""Bohemia Interactive""}","{""Bohemia Interactive""}","{""Action"",""Simulation"",""Strategy""}",2013-09-12
+431960,Wallpaper Engine,3.99,True,False,False,1,"{""Wallpaper Engine Team""}","{""Wallpaper Engine Team""}","{""Casual"",""Indie"",""Animation & Modeling"",""Design & Illustration"",""Photo Editing"",""Utilities""}",2018-11-16
+1868140,DAVE THE DIVER,10.99,True,True,False,4,"{""MINTROCKET""}","{""MINTROCKET""}","{""Adventure"",""Casual"",""RPG"",""Simulation""}",2023-06-28
+208650,Batman™: Arkham Knight,3.99,True,False,False,24,"{""Rocksteady Studios""}","{""WB Games""}","{""Action"",""Adventure""}",2015-06-23
+1794680,Vampire Survivors,3.74,True,True,False,8,"{""poncle""}","{""poncle""}","{""Action"",""Casual"",""Indie"",""RPG""}",2022-10-20
+1222670,The Sims™ 4,0.0,True,False,False,110,"{""Maxis""}","{""Electronic Arts""}","{""Adventure"",""Casual"",""Simulation"",""Free To Play""}",2020-06-18
+204360,Castle Crashers®,1.49,True,True,False,3,"{""The Behemoth""}","{""The Behemoth""}","{""Action"",""Adventure"",""Casual"",""Indie"",""RPG""}",2012-09-26
+219740,Don't Starve,2.49,True,True,True,4,"{""Klei Entertainment""}","{""Klei Entertainment""}","{""Adventure"",""Indie"",""Simulation""}",2013-04-23
+219150,Hotline Miami,1.99,True,True,True,1,"{""Dennaton Games""}","{""Devolver Digital""}","{""Action"",""Indie""}",2012-10-23
+1167630,Teardown,14.99,True,False,False,5,"{""Tuxedo Labs""}","{""Tuxedo Labs""}","{""Action"",""Indie"",""Simulation"",""Strategy""}",2022-04-21
+2881650,Content Warning,5.59,True,False,False,0,"{""Wilnyl"",""Philip"",""thePetHen"",""Skog"",""Zorro""}","{""Landfall""}","{""Action"",""Adventure"",""Indie""}",2024-04-01
+393380,Squad,19.99,True,False,False,21,"{""Offworld""}","{""Offworld""}","{""Action"",""Indie"",""Massively Multiplayer"",""Strategy""}",2020-09-23
+594570,Total War: WARHAMMER II,14.99,True,True,True,22,"{""CREATIVE ASSEMBLY"",""Feral Interactive (Mac)"",""Feral Interactive (Linux)""}","{""SEGA"",""Feral Interactive (Mac)"",""Feral Interactive (Linux)""}","{""Action"",""Strategy""}",2017-09-28
+990080,Hogwarts Legacy,5.99,True,False,False,1,"{""Avalanche Software""}","{""Warner Bros. Games""}","{""Action"",""Adventure"",""RPG""}",2023-02-10
+1222140,Detroit: Become Human,3.99,True,False,False,0,"{""Quantic Dream""}","{""Quantic Dream""}","{""Action"",""Adventure""}",2020-06-18
+238320,Outlast,3.74,True,True,True,1,"{""Red Barrels""}","{""Red Barrels""}","{""Action"",""Adventure"",""Indie""}",2013-09-04
+236390,War Thunder,0.0,True,True,True,40,"{""Gaijin Entertainment""}","{""Gaijin Network Ltd""}","{""Action"",""Massively Multiplayer"",""Simulation"",""Free To Play""}",2013-08-15
+387990,Scrap Mechanic,13.39,True,False,False,0,"{""Axolot Games""}","{""Axolot Games""}","{""Action"",""Adventure"",""Indie"",""Simulation"",""Early Access""}",2016-01-19
+1144200,Ready or Not,29.99,True,False,False,3,"{""VOID Interactive""}","{""VOID Interactive""}","{""Action"",""Adventure"",""Indie""}",2023-12-13
+413150,Stardew Valley,8.99,True,True,True,1,"{""ConcernedApe""}","{""ConcernedApe""}","{""Indie"",""RPG"",""Simulation""}",2016-02-26
+268910,Cuphead,13.99,True,True,False,3,"{""Studio MDHR Entertainment Inc.""}","{""Studio MDHR Entertainment Inc.""}","{""Action"",""Indie""}",2017-09-29
+322170,Geometry Dash,2.49,True,True,False,0,"{""RobTop Games""}","{""RobTop Games""}","{""Action"",""Indie""}",2014-12-22
+588650,Dead Cells,12.49,True,True,True,8,"{""Motion Twin""}","{""Motion Twin""}","{""Action"",""Adventure"",""Indie""}",2018-08-06
+1174180,Red Dead Redemption 2,14.99,True,False,False,0,"{""Rockstar Games""}","{""Rockstar Games""}","{""Action"",""Adventure""}",2019-12-05
+427520,Factorio,35.0,True,True,True,3,"{""Wube Software LTD.""}","{""Wube Software LTD.""}","{""Casual"",""Indie"",""Simulation"",""Strategy""}",2020-08-14
+240,Counter-Strike: Source,1.99,True,False,True,0,"{""Valve""}","{""Valve""}","{""Action""}",2004-11-01
+397540,Borderlands 3,5.99,True,False,False,2,"{""Gearbox Software""}","{""2K""}","{""Action"",""RPG""}",2020-03-13
+3164500,Schedule I,13.99,True,False,False,0,"{""TVGS""}","{""TVGS""}","{""Action"",""Indie"",""Simulation"",""Strategy"",""Early Access""}",2025-03-24
+548430,Deep Rock Galactic,8.99,True,False,False,13,"{""Ghost Ship Games""}","{""Coffee Stain Publishing""}","{""Action""}",2020-05-13
+1229490,ULTRAKILL,17.49,True,False,False,0,"{""Arsi \""Hakita\"" Patala""}","{""New Blood Interactive""}","{""Action"",""Indie"",""Early Access""}",2020-09-03
+361420,ASTRONEER,8.99,True,False,False,9,"{""System Era Softworks""}","{""System Era Softworks""}","{""Adventure"",""Indie""}",2019-02-05
+1238810,Battlefield™ V,49.99,True,False,False,2,"{""DICE""}","{""Electronic Arts""}","{""Action""}",2020-10-22
+379430,Kingdom Come: Deliverance,5.99,True,False,False,13,"{""Warhorse Studios""}","{""Warhorse Studios"",""Deep Silver""}","{""Action"",""Adventure"",""RPG""}",2018-02-13
+72850,The Elder Scrolls V: Skyrim,19.99,True,False,False,1,"{""Bethesda Game Studios""}","{""Bethesda Softworks""}","{""RPG""}",2011-11-10
+1326470,Sons Of The Forest,9.29,True,False,False,0,"{""Endnight Games Ltd""}","{""Newnight""}","{""Action"",""Adventure"",""Indie"",""Simulation""}",2024-02-22
+400,Portal,1.99,True,False,True,2,"{""Valve""}","{""Valve""}","{""Action""}",2007-10-10
+1063730,New World: Aeternum,59.99,True,False,False,2,"{""Amazon Games""}","{""Amazon Games""}","{""Action"",""Adventure"",""Massively Multiplayer"",""RPG""}",2021-09-28
+50100,Sid Meier's Civilization® V,9.89,True,True,True,15,"{""Firaxis Games"",""Aspyr (Mac)"",""Aspyr (Linux)""}","{""2K"",""Aspyr (Mac)"",""Aspyr (Linux)""}","{""Strategy""}",2010-09-21
+291550,Brawlhalla,0.0,True,True,False,5,"{""Blue Mammoth Games""}","{""Ubisoft""}","{""Action"",""Indie"",""Free To Play""}",2017-10-17
+945360,Among Us,2.99,True,False,False,0,"{""Innersloth""}","{""Innersloth""}","{""Casual""}",2018-11-16
+2767030,Marvel Rivals,0.0,True,False,False,0,"{""NetEase Games""}","{""NetEase Games""}","{""Action"",""Free To Play""}",2024-12-05
+1593500,God of War,19.99,True,False,False,0,"{""Santa Monica Studio"",""Jetpack Interactive""}","{""PlayStation Publishing LLC""}","{""Action"",""Adventure"",""RPG""}",2022-01-14
+1092790,Inscryption,7.99,True,True,True,1,"{""Daniel Mullins Games""}","{""Devolver Digital""}","{""Adventure"",""Indie"",""Strategy""}",2021-10-19
+264710,Subnautica,7.49,True,True,False,1,"{""Unknown Worlds Entertainment""}","{""Unknown Worlds Entertainment""}","{""Adventure"",""Indie""}",2018-01-23
+305620,The Long Dark,9.99,True,True,True,4,"{""Hinterland Studio Inc.""}","{""Hinterland Studio Inc.""}","{""Adventure"",""Indie"",""Simulation"",""Strategy""}",2017-08-01
+550,Left 4 Dead 2,1.99,True,False,True,0,"{""Valve""}","{""Valve""}","{""Action""}",2009-11-16
+374320,DARK SOULS™ III,59.99,True,False,False,3,"{""FromSoftware, Inc.""}","{""FromSoftware, Inc."",""Bandai Namco Entertainment""}","{""Action""}",2016-04-11
+394360,Hearts of Iron IV,14.99,True,True,True,26,"{""Paradox Development Studio""}","{""Paradox Interactive""}","{""Simulation"",""Strategy""}",2016-06-06
+2183900,"Warhammer 40,000: Space Marine 2",23.99,True,False,False,19,"{""Saber Interactive""}","{""Focus Entertainment""}","{""Action"",""Adventure"",""RPG""}",2024-09-09
+225540,Just Cause™ 3,2.99,True,False,False,12,"{""Avalanche Studios""}","{""Square Enix""}","{""Action"",""Adventure""}",2015-11-30
+620,Portal 2,1.99,True,False,True,1,"{""Valve""}","{""Valve""}","{""Action"",""Adventure""}",2011-04-18
+223470,POSTAL 2,0.99,True,False,True,2,"{""Running With Scissors""}","{""Running With Scissors""}","{""Action"",""Adventure"",""Indie""}",2012-11-02
+433850,Z1 Battle Royale,0.0,True,False,False,0,"{""Daybreak Game Company""}","{""Daybreak Game Company""}","{""Action"",""Adventure"",""Free To Play"",""Massively Multiplayer""}",2018-02-28
+242760,The Forest,4.59,True,False,False,0,"{""Endnight Games Ltd""}","{""Endnight Games Ltd""}","{""Action"",""Adventure"",""Indie"",""Simulation""}",2018-04-30
+1245620,ELDEN RING,38.99,True,False,False,2,"{""FromSoftware, Inc.""}","{""FromSoftware, Inc."",""Bandai Namco Entertainment""}","{""Action"",""RPG""}",2022-02-24
+284160,BeamNG.drive,19.99,True,False,False,0,"{""BeamNG""}","{""BeamNG""}","{""Racing"",""Simulation"",""Early Access""}",2015-05-29
+250900,The Binding of Isaac: Rebirth,7.49,True,True,True,5,"{""Nicalis, Inc."",""Edmund McMillen""}","{""Nicalis, Inc.""}","{""Action""}",2014-11-04
+1158310,Crusader Kings III,14.99,True,True,True,23,"{""Paradox Development Studio""}","{""Paradox Interactive""}","{""RPG"",""Simulation"",""Strategy""}",2020-09-01
+262060,Darkest Dungeon®,3.74,True,True,True,6,"{""Red Hook Studios""}","{""Red Hook Studios""}","{""Indie"",""RPG"",""Strategy""}",2016-01-19
+1966720,Lethal Company,7.49,True,False,False,0,"{""Zeekerss""}","{""Zeekerss""}","{""Action"",""Adventure"",""Indie"",""Early Access""}",2023-10-23
+892970,Valheim,9.99,True,True,True,1,"{""Iron Gate AB""}","{""Coffee Stain Publishing""}","{""Action"",""Adventure"",""Indie"",""RPG"",""Early Access""}",2021-02-02
+632470,Disco Elysium - The Final Cut,3.99,True,True,False,2,"{""ZA/UM""}","{""ZA/UM""}","{""RPG""}",2019-10-15
+391220,Rise of the Tomb Raider™,2.99,True,True,True,0,"{""Crystal Dynamics"",""Eidos-Montréal"",""Feral Interactive (Mac)"",""Feral Interactive (Linux)"",""Nixxes""}","{""Crystal Dynamics"",""Feral Interactive (Mac)"",""Feral Interactive (Linux)""}","{""Action"",""Adventure""}",2016-02-09
+700330,SCP: Secret Laboratory,0.0,True,False,False,0,"{""Northwood Studios""}","{""Northwood Studios""}","{""Action"",""Casual"",""Indie"",""RPG"",""Free To Play""}",2017-12-29
+1677740,Stumble Guys,0.0,True,False,False,0,"{""Scopely""}","{""Scopely""}","{""Action"",""Casual"",""Indie"",""Massively Multiplayer"",""Racing"",""Free To Play""}",2021-10-07
