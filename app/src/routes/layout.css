@@ -1,1 +1,6 @@
 @import 'tailwindcss';
+
+@theme {
+    --color-steam-blue: #171D25;
+    --color-steam-gray: #C5C3C0;
+}
