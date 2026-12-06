@@ -35,7 +35,7 @@
             </div>
 
             {#each { length: 3 }, y}
-                <GridItem {x} {y} />
+                <GridItem {x} {y} prompt1={colClues[y].clue!} prompt2={rowClues[x].clue!}/>
             {/each}
         {/each}
     </div>

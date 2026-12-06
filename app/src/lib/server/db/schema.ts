@@ -5,7 +5,7 @@ export const test = pgTable('test', {
 });
 
 export const games = pgTable('games', {
-	appId: bigint("app_id", {"mode": "bigint"}).notNull().primaryKey(),
+	appId: bigint("app_id", {"mode": "number"}).notNull().primaryKey(),
 	name: text().notNull(),
 	price: numeric().notNull(),
 	windows: boolean().notNull(),
@@ -17,7 +17,7 @@ export const puzzleAnswers = pgTable('puzzle_answers', {
 	puzzleDate: date("puzzle_date").notNull().primaryKey(),
 	rowNum: smallint("row_num").notNull(),
 	colNum: smallint("col_num").notNull(),
-	appId: bigint("app_id", {"mode": "bigint"}).notNull().references(() => games.appId)
+	appId: bigint("app_id", {"mode": "number"}).notNull().references(() => games.appId)
 })
 
 export const puzzleConditions = pgTable("puzzle_conditions", {
