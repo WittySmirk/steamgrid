@@ -32,6 +32,18 @@ For example, to add Tailwind CSS:
 npx sv add tailwindcss
 ```
 
+## Env Setup
+
+Make sure to set these in the .env:
+
+```
+DATABASE_USER={YOUR USERNAME HERE}
+DATABASE_PASSWORD={YOUR PASSWORD HERE}
+DATABASE_HOST={YOUR HOST}
+DATABASE_NAME={YOUR DB NAME}
+DATABASE_PORT={YOUR PORT}
+```
+
 ## Developing
 
 Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
@@ -50,6 +62,7 @@ To create a production version of your app:
 ```sh
 npm run build
 ```
+
 
 You can preview the production build with `npm run preview`.
 
